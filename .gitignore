@@ -1,0 +1,13 @@
+# 构建产物
+build/
+DerivedData/
+*.xcresult
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# 本机签名（团队编号、包名前缀）
+Config/Local.xcconfig
+
+# Mac 蓝牙调试脚本：已配对的 IQOS 只认手机，Mac 连不上，暂不公开
+tools/
