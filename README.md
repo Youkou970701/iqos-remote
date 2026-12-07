@@ -1,5 +1,7 @@
 # IQOS Remote · iPhone 上控制 IQOS ILUMA
 
+**中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 网页版的 IQOS 控制工具用的是网页蓝牙（Web Bluetooth），**iPhone 上的所有浏览器都不支持**，所以只能安卓用。
 这个项目是一个原生 iOS App，用 iPhone 蓝牙直接连 IQOS ILUMA：
 
